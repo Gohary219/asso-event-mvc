@@ -8,7 +8,7 @@ comptes, lieux, catégories, événements et inscriptions avec liste d'attente.
 - Francia MPEMBA
 - Matthias BRUEY
 - David MOUPAYA
-- Ethan ROUSSEAU-FILIPINI
+- Ethan ROUSSEAU-FILIPPINI
 - Enayatullah GOHARY
 
 ## Contenu du dossier
