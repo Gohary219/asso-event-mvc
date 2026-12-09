@@ -1,0 +1,13 @@
+# Fichiers système Windows et Mac
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Réglages personnels de VS Code
+.vscode/
+
+# Fichiers de sauvegarde de Looping
+*.lo1
+
+# Fichiers de log
+*.log
