@@ -10,13 +10,11 @@ les 10 requêtes de [requetes.sql](bdd/asso-event/requetes.sql).
 
 ## Équipe
 
-| | Nom | GitHub |
-|:-:|---|---|
-| <img src="https://github.com/Gohary219.png?size=80" width="40" alt=""> | Enayatullah Gohary | [@Gohary219](https://github.com/Gohary219) |
-| <img src="https://github.com/ethan-rssf.png?size=80" width="40" alt=""> | Ethan Rousseau-Filippini | [@ethan-rssf](https://github.com/ethan-rssf) |
-| <img src="https://github.com/Baabaao.png?size=80" width="40" alt=""> | Matthias Bruey | [@Baabaao](https://github.com/Baabaao) |
-| <img src="https://github.com/David-MPLF.png?size=80" width="40" alt=""> | David Moupaya | [@David-MPLF](https://github.com/David-MPLF) |
-| <img src="https://github.com/Melo81730.png?size=80" width="40" alt=""> | Francia Mpemba | [@Melo81730](https://github.com/Melo81730) |
+- Enayatullah Gohary
+- Ethan Rousseau-Filippini
+- Matthias Bruey
+- David Moupaya
+- Francia Mpemba
 
 ## Technologies
 
