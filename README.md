@@ -8,6 +8,16 @@ Le site repose uniquement sur le dossier [bdd/asso-event/](bdd/asso-event/) :
 règles de gestion, modèle de données, script de création, données de test et
 les 10 requêtes de [requetes.sql](bdd/asso-event/requetes.sql).
 
+## Équipe
+
+| | Nom | GitHub |
+|:-:|---|---|
+| <img src="https://github.com/Gohary219.png?size=80" width="40" alt=""> | Enayatullah Gohary | [@Gohary219](https://github.com/Gohary219) |
+| <img src="https://github.com/ethan-rssf.png?size=80" width="40" alt=""> | Ethan Rousseau-Filippini | [@ethan-rssf](https://github.com/ethan-rssf) |
+| <img src="https://github.com/Baabaao.png?size=80" width="40" alt=""> | Matthias Bruey | [@Baabaao](https://github.com/Baabaao) |
+| <img src="https://github.com/David-MPLF.png?size=80" width="40" alt=""> | David Moupaya | [@David-MPLF](https://github.com/David-MPLF) |
+| <img src="https://github.com/Melo81730.png?size=80" width="40" alt=""> | Francia Mpemba | [@Melo81730](https://github.com/Melo81730) |
+
 ## Technologies
 
 - PHP 8 natif, organisé en **MVC**, sans framework ni dépendance externe
@@ -235,8 +245,3 @@ le site (`AssistantController`).
 - faire passer automatiquement une personne de la liste d'attente aux inscrits confirmés.
 
 La requête 6 indique seulement qui est en tête de la liste d'attente.
-
-## Équipe
-
-Projet réalisé par Francia Mpemba, Matthias Bruey, David Moupaya,
-Ethan Rousseau-Filippini et Enayatullah Gohary.
