@@ -235,3 +235,8 @@ le site (`AssistantController`).
 - faire passer automatiquement une personne de la liste d'attente aux inscrits confirmés.
 
 La requête 6 indique seulement qui est en tête de la liste d'attente.
+
+## Équipe
+
+Projet réalisé par Francia Mpemba, Matthias Bruey, David Moupaya,
+Ethan Rousseau-Filippini et Enayatullah Gohary.
